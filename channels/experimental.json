@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "experimental",
-  "versionCode": 1060,
-  "versionName": "0.1.1060",
-  "size": 2666921,
-  "sha256": "8801c571847f11c085e06b262ceb63dfe6305d29084a2bcfbbfb22653f05110a",
+  "versionCode": 1069,
+  "versionName": "0.1.1069",
+  "size": 2669789,
+  "sha256": "c0d97e5891ce7b7609389ecc1463a510f966adbae0991bcf8f73e22cdb0701b9",
   "certSha256": "bcf3b47d0808e7b18a8428f277e60bede61cee82e86d4eeeb37aa77b66ff218d",
-  "apkUrl": "https://raw.githubusercontent.com/mr-banana7/g2-ponte-updates/main/versions/1060/g2-ponte.apk"
+  "apkUrl": "https://raw.githubusercontent.com/mr-banana7/g2-ponte-updates/main/versions/1069/g2-ponte.apk"
 }
